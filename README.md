@@ -31,26 +31,29 @@ It must provide secure access for students, administrators, and staff while prot
 
 ## USECASE DIAGRAM:
 
-<img width="1457" height="1047" alt="image" src="https://github.com/user-attachments/assets/c24a93bc-aab4-42d5-ae3e-b3a6e988244c" />
+<img width="627" height="725" alt="image" src="https://github.com/user-attachments/assets/6b1da703-fa5b-4ef4-bb50-ffd064d22acc" />
+
 
 
 
 ## CLASS DIAGRAM:
 
-<img width="990" height="708" alt="image" src="https://github.com/user-attachments/assets/fc26ff3a-b8b8-4a74-8698-660da339a5f8" />
+<img width="1092" height="771" alt="image" src="https://github.com/user-attachments/assets/69134d77-b1b1-4bd0-a534-1d1e51f6634f" />
+
 
 
 
 ## SEQUENCE DIAGRAM:
 
-<img width="986" height="714" alt="image" src="https://github.com/user-attachments/assets/49d31311-746e-432f-a03c-931a39c72464" />
+<img width="1093" height="886" alt="image" src="https://github.com/user-attachments/assets/600ec3c2-0015-498e-bc8f-08479ef528d3" />
+
 
 
 
 
 ## COMMUNICATION DIAGRAM:
+<img width="1077" height="585" alt="image" src="https://github.com/user-attachments/assets/e666e0b0-b34e-4150-aeaa-7822a1c20f35" />
 
-<img width="988" height="708" alt="image" src="https://github.com/user-attachments/assets/17ee0065-a9f1-4e61-b5e7-3694885a06da" />
 
 
 
@@ -58,13 +61,14 @@ It must provide secure access for students, administrators, and staff while prot
 
 ## ACTIVITY DIAGRAM:
 
-<img width="988" height="714" alt="image" src="https://github.com/user-attachments/assets/5ae7f83c-4397-48ba-be99-6062ef3f3c91" />
+<img width="717" height="957" alt="image" src="https://github.com/user-attachments/assets/96dd0c9b-4244-44e7-879f-8d08e0dcd7ff" />
+
 
 
 
 
 ## PACKAGE DIAGRAM:
-<img width="983" height="710" alt="image" src="https://github.com/user-attachments/assets/13720a39-87f2-4745-a961-a5e13142a258" />
+<img width="910" height="535" alt="image" src="https://github.com/user-attachments/assets/75437a7b-4cd9-4710-a844-735b47dab10a" />
 
 
 
